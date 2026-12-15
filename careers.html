@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en" class="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Careers — SILVA INDUSSTRY</title>
+  <meta name="description" content="Join SILVA INDUSSTRY across Software, Hardware, AI, Cybersecurity, Network Architecture, and Game Development." />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="assets/js/tailwind-config.js"></script>
+  <link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+<body data-page="careers" class="bg-[#05070e] text-slate-200 antialiased">
+  <div id="site-header"></div>
+
+  <main>
+    <!-- HEADER -->
+    <section class="relative bg-tech-grid bg-radial-glow py-16 sm:py-20 border-b border-slate-800/70">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-5">
+        <div class="max-w-3xl space-y-4">
+          <div class="font-mono text-xs uppercase tracking-[0.22em] text-cyan-400">Join Our Engineering Labs</div>
+          <h1 class="font-display text-4xl sm:text-5xl font-bold text-white">
+            Build Systems That <span class="text-gradient-brand">Define the Decade</span>
+          </h1>
+          <p class="text-base sm:text-lg text-slate-300 leading-relaxed">
+            We hire autonomous builders—systems programmers, silicon architects, AI researchers, red-teamers, network engineers, and real-time 3D specialists.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- PERKS -->
+    <section class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-16 pb-8">
+      <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-5 reveal">
+        <div class="glass-card rounded-2xl p-5">
+          <div class="font-mono text-xs text-cyan-400 mb-1.5">01 // COMPUTE</div>
+          <h3 class="font-display font-bold text-white">Dedicated GPU &amp; Lab Access</h3>
+          <p class="text-xs text-slate-400 mt-1.5">Unrestricted access to in-house H100 inference nodes, oscilloscopes, and dev kits.</p>
+        </div>
+        <div class="glass-card rounded-2xl p-5">
+          <div class="font-mono text-xs text-violet-400 mb-1.5">02 // FLEXIBILITY</div>
+          <h3 class="font-display font-bold text-white">Global Hybrid Culture</h3>
+          <p class="text-xs text-slate-400 mt-1.5">Work from Colombo, Singapore, Zurich, or remotely with async-first engineering sprints.</p>
+        </div>
+        <div class="glass-card rounded-2xl p-5">
+          <div class="font-mono text-xs text-emerald-400 mb-1.5">03 // RESEARCH</div>
+          <h3 class="font-display font-bold text-white">20% Open R&amp;D Fridays</h3>
+          <p class="text-xs text-slate-400 mt-1.5">Explore new Rust kernels, custom shaders, CVEs, or prototype hardware concepts.</p>
+        </div>
+        <div class="glass-card rounded-2xl p-5">
+          <div class="font-mono text-xs text-amber-400 mb-1.5">04 // REWARDS</div>
+          <h3 class="font-display font-bold text-white">Equity &amp; IP Royalties</h3>
+          <p class="text-xs text-slate-400 mt-1.5">Top-decile compensation plus profit-sharing on original Silva Interactive IP and patents.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- OPEN ROLES -->
+    <section class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+      <div class="flex flex-col md:flex-row md:items-center justify-between gap-4 mb-8">
+        <div>
+          <h2 class="font-display text-3xl font-bold text-white">Open Engineering Positions</h2>
+          <p class="text-sm text-slate-400 mt-1">Filter roles by division and submit your engineering dossier directly.</p>
+        </div>
+        <div id="careers-filters" class="flex flex-wrap gap-2"></div>
+      </div>
+
+      <div id="careers-list" class="space-y-4"></div>
+    </section>
+  </main>
+
+  <!-- APPLY MODAL -->
+  <div id="apply-modal" class="fixed inset-0 z-[100] hidden items-center justify-center p-4 modal-backdrop">
+    <div class="w-full max-w-lg rounded-3xl bg-[#0a1020] border border-slate-700/80 shadow-2xl overflow-hidden">
+      <div class="px-6 py-4 border-b border-slate-800 flex items-center justify-between">
+        <div>
+          <div class="font-mono text-[10px] text-cyan-400 uppercase">Candidate Dossier</div>
+          <h3 id="apply-role-title" class="font-display text-lg font-bold text-white"></h3>
+        </div>
+        <button id="apply-close" type="button" class="px-2.5 py-1 rounded-lg bg-slate-800 text-xs font-mono text-slate-300 hover:text-white">CLOSE</button>
+      </div>
+      <form id="apply-form" class="p-6 space-y-4">
+        <div>
+          <label class="block text-xs font-mono text-slate-400 mb-1.5">Full Name</label>
+          <input type="text" required placeholder="Alex Perera" class="w-full px-3.5 py-2.5 rounded-xl bg-slate-900 border border-slate-700 text-sm text-white focus:border-cyan-400 focus:outline-none" />
+        </div>
+        <div>
+          <label class="block text-xs font-mono text-slate-400 mb-1.5">Email Address</label>
+          <input type="email" required placeholder="alex@domain.com" class="w-full px-3.5 py-2.5 rounded-xl bg-slate-900 border border-slate-700 text-sm text-white focus:border-cyan-400 focus:outline-none" />
+        </div>
+        <div>
+          <label class="block text-xs font-mono text-slate-400 mb-1.5">GitHub / Portfolio / LinkedIn URL</label>
+          <input type="url" required placeholder="https://github.com/username" class="w-full px-3.5 py-2.5 rounded-xl bg-slate-900 border border-slate-700 text-sm text-white focus:border-cyan-400 focus:outline-none" />
+        </div>
+        <div>
+          <label class="block text-xs font-mono text-slate-400 mb-1.5">Notable Project or System You Built</label>
+          <textarea rows="3" required placeholder="Tell us about a challenging system, PCB, shader, or security audit you led..." class="w-full px-3.5 py-2.5 rounded-xl bg-slate-900 border border-slate-700 text-sm text-white focus:border-cyan-400 focus:outline-none"></textarea>
+        </div>
+        <button type="submit" class="w-full py-3 rounded-xl text-sm font-semibold text-white btn-primary-glow">Transmit Application</button>
+      </form>
+    </div>
+  </div>
+
+  <div id="site-footer"></div>
+
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/layout.js"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

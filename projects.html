@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en" class="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Projects &amp; Case Studies — SILVA INDUSSTRY</title>
+  <meta name="description" content="Explore verified deployments by SILVA INDUSSTRY across distributed software, custom edge hardware, private AI, eBPF cybersecurity, 400G networking, and Unreal Engine 5 games." />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="assets/js/tailwind-config.js"></script>
+  <link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+<body data-page="projects" class="bg-[#05070e] text-slate-200 antialiased">
+  <div id="site-header"></div>
+
+  <main>
+    <!-- HEADER -->
+    <section class="relative bg-tech-grid bg-radial-glow py-16 sm:py-20 border-b border-slate-800/70">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-6">
+        <div class="max-w-3xl space-y-4">
+          <div class="font-mono text-xs uppercase tracking-[0.22em] text-cyan-400">Shipped Systems &amp; IP</div>
+          <h1 class="font-display text-4xl sm:text-5xl font-bold text-white">
+            Portfolio &amp; <span class="text-gradient-brand">Case Studies</span>
+          </h1>
+          <p class="text-base sm:text-lg text-slate-300 leading-relaxed">
+            Filter by engineering division and open any architecture dossier to inspect the technical challenges, stack, and measurable production outcomes.
+          </p>
+        </div>
+
+        <div id="projects-filters" class="flex flex-wrap gap-2 pt-2"></div>
+      </div>
+    </section>
+
+    <!-- PROJECTS GRID -->
+    <section class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
+      <div id="projects-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6"></div>
+    </section>
+  </main>
+
+  <!-- CASE STUDY MODAL -->
+  <div id="project-modal" class="fixed inset-0 z-[100] hidden items-center justify-center p-4 modal-backdrop">
+    <div class="w-full max-w-2xl rounded-3xl bg-[#0a1020] border border-slate-700/80 shadow-2xl overflow-hidden max-h-[90vh] flex flex-col">
+      <div class="px-6 py-5 border-b border-slate-800 flex items-center justify-between gap-4">
+        <span id="pm-badge" class="text-xs font-mono px-3 py-1 rounded-full bg-cyan-500/15 text-cyan-300 border border-cyan-500/30"></span>
+        <button id="pm-close" type="button" aria-label="Close modal" class="px-2.5 py-1 rounded-lg bg-slate-800 text-slate-300 hover:text-white text-xs font-mono">CLOSE [ESC]</button>
+      </div>
+      <div class="p-6 sm:p-8 overflow-y-auto space-y-6">
+        <div>
+          <h2 id="pm-title" class="font-display text-2xl sm:text-3xl font-bold text-white"></h2>
+          <p id="pm-client" class="text-xs font-mono text-slate-400 mt-1"></p>
+        </div>
+        <p id="pm-summary" class="text-sm sm:text-base text-slate-300 leading-relaxed"></p>
+        <div class="grid sm:grid-cols-2 gap-4">
+          <div class="p-4 rounded-2xl bg-slate-900/90 border border-slate-800">
+            <div class="font-mono text-xs text-amber-300 uppercase mb-2">Engineering Challenge</div>
+            <p id="pm-challenge" class="text-xs sm:text-sm text-slate-300 leading-relaxed"></p>
+          </div>
+          <div class="p-4 rounded-2xl bg-slate-900/90 border border-slate-800">
+            <div class="font-mono text-xs text-cyan-300 uppercase mb-2">Silva Architecture</div>
+            <p id="pm-solution" class="text-xs sm:text-sm text-slate-300 leading-relaxed"></p>
+          </div>
+        </div>
+        <div>
+          <div class="font-mono text-xs text-slate-400 uppercase mb-2">Verified Impact</div>
+          <ul id="pm-metrics" class="grid sm:grid-cols-3 gap-2.5"></ul>
+        </div>
+        <div>
+          <div class="font-mono text-xs text-slate-400 uppercase mb-2">Technology Stack</div>
+          <div id="pm-stack" class="flex flex-wrap gap-2"></div>
+        </div>
+        <div class="pt-2 flex justify-end">
+          <a id="pm-cta" href="contact.html" class="px-6 py-3 rounded-xl text-sm font-semibold text-white btn-primary-glow">Build Similar Architecture</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div id="site-footer"></div>
+
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/layout.js"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
